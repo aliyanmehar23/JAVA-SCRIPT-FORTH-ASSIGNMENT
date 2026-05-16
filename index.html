@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Assignment Ch 17-20</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #f9fafb; }
+       .question { background: white; padding: 18px; margin: 15px 0; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+        h3 { margin: 0 0 10px 0; color: #dc2626; }
+        input, button { padding: 8px 12px; margin: 5px; border: 1px solid #d1d5db; border-radius: 4px; }
+        button { background: #ef4444; color: white; border: none; cursor: pointer; }
+        button:hover { background: #dc2626; }
+       .output { font-weight: 600; margin-top: 10px; color: #111827; white-space: pre-line; }
+    </style>
+</head>
+<body>
+    <h1>JavaScript Chapters 17-20: Arrays & Loops</h1>
+
+    <!-- Q1: Multidimensional empty array -->
+    <div class="question">
+        <h3>Q1: Empty Multidimensional Array</h3>
+        <button onclick="q1MultiArray()">Create & Show</button>
+        <p class="output" id="q1Result"></p>
+    </div>
+
+    <!-- Q2: Multidimensional matrix -->
+    <div class="question">
+        <h3>Q2: Matrix 3x3</h3>
+        <button onclick="q2Matrix()">Show Matrix</button>
+        <p class="output" id="q2Result"></p>
+    </div>
+
+    <!-- Q3: Numeric counting 1 to 10 -->
+    <div class="question">
+        <h3>Q3: Counting 1 to 10</h3>
+        <button onclick="q3Counting()">Show Counting</button>
+        <p class="output" id="q3Result"></p>
+    </div>
+
+    <!-- Q4: Multiplication table -->
+    <div class="question">
+        <h3>Q4: Multiplication Table</h3>
+        <input type="number" id="tableNum" placeholder="Enter number">
+        <input type="number" id="tableLen" placeholder="Enter length">
+        <button onclick="q4Table()">Generate Table</button>
+        <p class="output" id="q4Result"></p>
+    </div>
+
+    <!-- Q5: Print fruits array using for loop -->
+    <div class="question">
+        <h3>Q5: Print Fruits Array</h3>
+        <button onclick="q5Fruits()">Print Fruits</button>
+        <p class="output" id="q5Result"></p>
+    </div>
+
+    <!-- Q6: Generate series -->
+    <div class="question">
+        <h3>Q6: Generate Series</h3>
+        <button onclick="q6Series()">Show All Series</button>
+        <p class="output" id="q6Result"></p>
+    </div>
+
+    <!-- Q7: Search in array -->
+    <div class="question">
+        <h3>Q7: Search Item in Array</h3>
+        <input type="text" id="searchItem" placeholder="Enter item to search">
+        <button onclick="q7Search()">Search</button>
+        <p class="output" id="q7Result"></p>
+    </div>
+
+    <!-- Q8: Largest number -->
+    <div class="question">
+        <h3>Q8: Largest Number</h3>
+        <button onclick="q8Largest()">Find Largest</button>
+        <p class="output" id="q8Result"></p>
+    </div>
+
+    <!-- Q9: Smallest number -->
+    <div class="question">
+        <h3>Q9: Smallest Number</h3>
+        <button onclick="q9Smallest()">Find Smallest</button>
+        <p class="output" id="q9Result"></p>
+    </div>
+
+    <!-- Q10: Multiples of 5 -->
+    <div class="question">
+        <h3>Q10: Multiples of 5 from 1 to 100</h3>
+        <button onclick="q10Multiples()">Show Multiples</button>
+        <p class="output" id="q10Result"></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+</body>
+</html>
